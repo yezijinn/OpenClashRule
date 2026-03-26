@@ -63,3 +63,6 @@
 - DOMAIN-SUFFIX,zh.z-lib.fm,默认代理
 - DOMAIN-SUFFIX,zh.z-lib.gd,默认代理
 - DOMAIN-SUFFIX,zh.z-library.sk,默认代理
+- DOMAIN-SUFFIX,docker.io,默认代理
+- DOMAIN-SUFFIX,bitnami.com,默认代理
+- DOMAIN-SUFFIX,bitnami.com.cn,默认代理
