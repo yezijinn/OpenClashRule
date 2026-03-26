@@ -9,12 +9,9 @@
 - DOMAIN-SUFFIX,bangumi.moe,默认代理
 - DOMAIN-SUFFIX,board.cherrynet.work,默认代理
 - DOMAIN-SUFFIX,cdn4.cdn-telegram.org,默认代理
-- DOMAIN-SUFFIX,chat.openai.com,默认代理
-- DOMAIN-SUFFIX,chatdoc.com,默认代理
 - DOMAIN-SUFFIX,ciyy.cc,默认代理
 - DOMAIN-SUFFIX,cloud.tdeh.top,默认代理
 - DOMAIN-SUFFIX,congvps.icu,默认代理
-- DOMAIN-SUFFIX,crunchyroll.com,默认代理
 - DOMAIN-SUFFIX,dash.bitzconnect.com,默认代理
 - DOMAIN-SUFFIX,dash.yushe.org,默认代理
 - DOMAIN-SUFFIX,dashboard.xttlove.uk,默认代理
@@ -65,5 +62,4 @@
 - DOMAIN-SUFFIX,z-lib.gs,默认代理
 - DOMAIN-SUFFIX,zh.z-lib.fm,默认代理
 - DOMAIN-SUFFIX,zh.z-lib.gd,默认代理
-- DOMAIN-SUFFIX,zh.z-lib.gs,默认代理
 - DOMAIN-SUFFIX,zh.z-library.sk,默认代理
